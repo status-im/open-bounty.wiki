@@ -1,3 +1,5 @@
+This document describes process guidelines to be followed when contributing to Status Open Bounty repo.
+
 # Issues
   - Issues should have type, priority and size (difficulty) assigned via corresponding labels
   - Issue descriptions should include the following fields:
