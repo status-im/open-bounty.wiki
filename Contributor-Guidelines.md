@@ -1,5 +1,7 @@
 This document describes process guidelines to be followed when contributing to Status Open Bounty repo.
 
+First, make sure to familiarize yourself with the [README](https://github.com/status-im/open-bounty/blob/develop/README.md) and [Testing](https://github.com/status-im/open-bounty/blob/develop/doc/testing.md) documents in order to setup the project properly.
+
 # Issues
   - Issues should have type, priority and size (difficulty) assigned via corresponding labels
   - Issue descriptions should include the following fields:
