@@ -13,8 +13,12 @@ First, make sure to familiarize yourself with the [README](https://github.com/st
     - **Additional information**
 
 # Pull requests
-  - PRs should have an associated issue number they're addressing
-  - Start the title of the PR with [FIX #NNN], where #NNN is the PR number
+  - Branch names should have:
+    - prefixes indicating issue type (`bug`, `feature`, `doc`, `test`)
+    - short description in lisp-case
+    - and include associated issue number
+    For instance, `bug/messy-problem-#1234`
+  - Start the title of the PR with [FIX #NNN], where #NNN is the issue number
   - Always include `Status:` in the PR description to indicate whether PR is `WIP` or `Finished`.
   - PR description should include the following sections:
     - **Summary**
