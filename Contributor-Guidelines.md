@@ -5,7 +5,7 @@ This document describes process guidelines to be followed when contributing to S
   - Issue descriptions should include the following fields:
     - **Summary**
     - **Type**
-    - **User story**
+    - (*Features or enhancements only*)**User story**
     - (*Bugs only*) **Expected behavior**
     - (*Bugs only*) **Actual behavior**
     - **Additional information**
