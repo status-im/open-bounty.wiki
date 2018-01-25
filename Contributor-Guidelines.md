@@ -13,7 +13,7 @@ First, make sure to familiarize yourself with the [README](https://github.com/st
     - **Additional information**
 
 # Pull requests
-  - Branch names should have:
+  - Branch names should include:
     - prefixes indicating issue type (`bug`, `feature`, `doc`, `test`)
     - short description in lisp-case
     - and include associated issue number
