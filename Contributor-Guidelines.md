@@ -7,7 +7,7 @@ First, make sure to familiarize yourself with the [README](https://github.com/st
   - Issue descriptions should include the following fields:
     - **Summary**
     - **Type**
-    - (*Features or enhancements only*)**User story**
+    - (*Features or enhancements only*) **User story**
     - (*Bugs only*) **Expected behavior**
     - (*Bugs only*) **Actual behavior**
     - **Additional information**
