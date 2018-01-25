@@ -20,3 +20,4 @@ First, make sure to familiarize yourself with the [README](https://github.com/st
     - **Summary**
     - **Notes**
     - **Status**
+  - Merges into `develop` branch should be approved by at least 1 person, into `master` - by 2.
