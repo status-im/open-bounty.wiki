@@ -3,7 +3,7 @@
 This describes the sequence of events happening once a PR for an issue with a bounty was merged by repo maintainer.
 
 ### Quick info on transaction hashes
-In the sequence described below, several types of hashes are used. SOB checks presence of different hashes on records in the `issues` table to decide which action to take on an issue. These hashes are:
+In the sequence described below, several types of hashes are used. SOB checks presence of different hashes on records in the `issues` table to decide which action to take on an issue and associated contract. These hashes are:
 - `transaction_hash`: set when contract is deployed to the labeled issue
 - `execute_hash`: set when PR for an issue with a bounty was merged
 - `confirm_hash`: fetched from receipt from transaction invoked in previous step
