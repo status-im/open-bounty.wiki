@@ -2,6 +2,15 @@
 
 This describes the sequence of events happening once a PR for an issue with a bounty was merged by repo maintainer.
 
+### Quick info on transaction hashes
+In the sequence described below, several types of hashes are used. SOB checks presence of different hashes on records in the `issues` table to decide which action to take on an issue. These hashes are:
+- `transaction_hash`: set when contract is deployed to the labeled issue
+- `execute_hash`: set when PR for an issue with a bounty was merged
+- `confirm_hash`: fetched from receipt from transaction invoked in previous step
+- `payout_hash`: set when payout was confirmed via `Manage Payouts`
+
+The event flow is given below.
+
 ### 1. PR closed and merged
 - app receives notification via GitHub App webhook (endpoint: `/webhook-app`)
 - `handle-claim` fn is invoked which will:
@@ -34,12 +43,13 @@ Payout confirmation action results in a `:confirm-payout` event. Its handler wil
 - use `confirm_hash` to construct transaction payload
 - set `:confirming?` flag to `true`
 - execute `confirmTransaction()` call
-- pass transaction callback to `send-transaction!`. Once invoked, the callback will:
+- pass transaction callback to `confirmTransaction()`. Once invoked, the callback will:
+  - get `payout_hash` passed as an argument
   - dispatch `:save-payout-hash` event. Its handler will:
     - POST to /api/user/bounty/%s/payout
       - This will update `payout_hash` in `issues` DB table
-    - if POST is successful, dispatch :payout-confirmed
-      - :payout-confirmed will update  `:confirmed?` to `true` and remove `:confirming?` flag
+    - if POST is successful, dispatch `:payout-confirmed`
+      - `:payout-confirmed` will update  `:confirmed?` to `true` and remove `:confirming?` flag
 
 ### 5. `update-payout-receipt` scheduler thread
 - input query name: `confirmed-payouts`. This selects confirmed payouts (the ones that have `payout_hash` and do not have `payout_receipt` set)
