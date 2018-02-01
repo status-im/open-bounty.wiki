@@ -5,7 +5,7 @@ This describes the sequence of events happening once a PR for an issue with a bo
 ### 1. PR closed and merged
 - app receives notification via GitHub App webhook (endpoint: `/webhook-app`)
 - `handle-claim` fn is invoked which will:
-- save PR in the DB, where state=1 for merged
+- save PR in the `pull_requests` DB table, where state=1 for merged PRs
 - update issue in the DB with commit SHA, if PR was merged
 
 Afterwards two interleaving sequences of actions come into play: scheduler threads and manual user interaction in the `Manage Payouts` tab.
