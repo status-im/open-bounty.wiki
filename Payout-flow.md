@@ -9,7 +9,7 @@ In the sequence described below, several types of hashes are used. SOB checks pr
 - `confirm_hash`: fetched from receipt from transaction invoked in previous step
 - `payout_hash`: set when payout was confirmed via `Manage Payouts`
 
-The event flow is given below.
+The event flow is given below. For the bounty to be paid, each issue has to go through the steps in given order.
 
 ### 1. PR closed and merged
 - app receives notification via GitHub App webhook (endpoint: `/webhook-app`)
