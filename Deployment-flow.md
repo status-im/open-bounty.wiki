@@ -1,4 +1,4 @@
-This briefly describes events that occur when an issue is labeled as bounty a new contract has to deployed.
+This briefly describes events that occur when an issue is labeled as bounty and a new contract has to deployed.
 
 1. Issue is labeled
 2. Event is received via webhook
