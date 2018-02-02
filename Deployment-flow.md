@@ -7,4 +7,5 @@ This briefly describes events that occur when an issue is labeled as bounty a ne
 5. `transaction_hash` is stored in the `issues` table
 6. `update-issue-contract-address` scheduler thread fetches transaction receipt, updates `contract_address` and updates GitHub comment with a new image and current balance
 7. `deploy-pending-contracts` scheduler thread checks if there are issues that did not have corresponding contracts deployed and attempts to redeploy
-8. `update-balances` scheduler thread checks balances and updates GitHub comment
+8. `update-balances` scheduler thread checks balances and updates GitHub comment accordingly
+9. `update-contract-internal-balances` scheduler threads updates internal ERC20 token balances for all deployed contracts. This is required by current contract code
