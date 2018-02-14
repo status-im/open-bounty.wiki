@@ -1,3 +1,2 @@
-Welcome to the Status Open Bounty wiki!
+Documentation is part of the repository and [can be found at the `doc/` directory](https://github.com/status-im/open-bounty/tree/develop/doc).
 
-Please see [Guidelines](https://github.com/status-im/open-bounty/wiki/Contributor-Guidelines) for development process guidelines.
